@@ -1,13 +1,16 @@
-﻿cff-version: 1.2.0
-title: >-
-  PPM-EA: Persistent Performance Models for Failure Regime
-  Analysis in Simulated LLM Agents
-message: >-
-  If you use this software or build on its methodology,
-  please cite it using the metadata below.
+cff-version: 1.2.0
+title: "PPM-EA: Persistent Performance Models for Failure Regime Analysis in Simulated LLM Agents"
+message: "If you use this repository, please cite it using the metadata below."
 type: software
+authors:
+  - family-names: "Consolaro"
+    given-names: "Leandro"
 license: MIT
-repository-code: 'https://github.com/leandroconsolaro66/ppm-ea'  # ← fill in before publishing
+repository-code: "https://github.com/leandroconsolaro66/ppm-ea"
+url: "https://doi.org/10.5281/zenodo.20778488"
+doi: "10.5281/zenodo.20778488"
+version: "v1.0.0"
+date-released: 2026-06-20
 abstract: >-
   A controlled simulation framework for studying evaluation-induced
   structure in LLM agent performance. PPM-EA operationalizes three
@@ -22,4 +25,3 @@ keywords:
   - failure regimes
   - closed-loop feedback
   - simulation
-date-released: '2026-06-20'

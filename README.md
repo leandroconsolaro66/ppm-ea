@@ -1,5 +1,7 @@
 ﻿# PPM-EA: Persistent Performance Models — Execution Anchored Drift Analysis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20778488.svg)](https://doi.org/10.5281/zenodo.20778488)
+
 > **Status: simulation study + directional real-agent pilot.**
 > Experiments 1 and 2 are fully simulated (N=160/400 records, binary factors, no LLM inference).
 > A small external probe with a real local LLM (N=72 step records) provides directional evidence for
@@ -446,13 +448,17 @@ If you use PPM-EA or build on its methodology, please cite:
 
 ```bibtex
 @software{ppm_ea_2026,
+  author    = {Consolaro, Leandro},
   title     = {{PPM-EA}: Persistent Performance Models for Failure Regime
                Analysis in Simulated {LLM} Agents},
   year      = {2026},
+  doi       = {10.5281/zenodo.20778488},
   url       = {https://github.com/leandroconsolaro66/ppm-ea},
   note      = {NeurIPS Workshop on Evaluating Evaluations of Language Models}
 }
 ```
+
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.20778488
 
 See also `CITATION.cff` for machine-readable metadata.
 
