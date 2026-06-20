@@ -25,3 +25,12 @@ keywords:
   - failure regimes
   - closed-loop feedback
   - simulation
+references:
+  - type: article
+    authors:
+      - family-names: "Consolaro"
+        given-names: "Leandro"
+    title: "Persistent Performance Models for Failure Regime Analysis in Simulated LLM Agents: A Controlled Ablation Study"
+    doi: "10.5281/zenodo.20778789"
+    url: "https://doi.org/10.5281/zenodo.20778789"
+    year: 2026

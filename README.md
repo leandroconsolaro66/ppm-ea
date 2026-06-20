@@ -1,6 +1,7 @@
 ﻿# PPM-EA: Persistent Performance Models — Execution Anchored Drift Analysis
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20778488.svg)](https://doi.org/10.5281/zenodo.20778488)
+[![Preprint](https://zenodo.org/badge/DOI/10.5281/zenodo.20778789.svg)](https://doi.org/10.5281/zenodo.20778789)
 
 > **Status: simulation study + directional real-agent pilot.**
 > Experiments 1 and 2 are fully simulated (N=160/400 records, binary factors, no LLM inference).
@@ -458,7 +459,8 @@ If you use PPM-EA or build on its methodology, please cite:
 }
 ```
 
-**Zenodo DOI:** https://doi.org/10.5281/zenodo.20778488
+**Zenodo DOI (software):** https://doi.org/10.5281/zenodo.20778488
+**Preprint (paper):** https://doi.org/10.5281/zenodo.20778789
 
 See also `CITATION.cff` for machine-readable metadata.
 
