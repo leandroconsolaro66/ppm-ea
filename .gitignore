@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Simulation results are committed to the repo (deterministic, needed for figures).
+# Remove these lines if you want to regenerate from scratch:
+#   logs/*.json
+#   real_agent_pilot/logs/pilot_results.json
+
+# Generated paper intermediates (rebuild from paper_camera_ready.md)
+paper/cr_body.html
+
+# Temporary backup files (not needed for reproduction)
+*_gemma4.json
+*_deepseek*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Coverage / testing
+.coverage
+htmlcov/
+.pytest_cache/

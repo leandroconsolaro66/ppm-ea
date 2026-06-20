@@ -1,0 +1,52 @@
+verifier_types:
+  - high_reliability
+  - low_reliability
+  - human_sim
+  - random_baseline
+  - ensemble_3
+
+factors:
+  monitoring: [low, high]
+  entropy: [low, high]
+
+seeds: [42, 43, 44, 45, 46]
+tasks_per_condition: 4
+steps_per_task: 12
+
+simulation:
+  base_performance: 0.70
+  monitoring_boost: 0.12
+  entropy_noise_high: 0.12
+  entropy_noise_low: 0.03
+
+verifiers:
+  high_reliability:
+    sensitivity: 0.95   # P(report_true  | true_true)
+    specificity: 0.90   # P(report_false | true_false)
+
+  low_reliability:
+    sensitivity: 0.75
+    specificity: 0.70
+
+  human_sim:
+    base_sensitivity: 0.88
+    base_specificity: 0.72   # leniency: misses ~28% of failures
+    anchor_boost:     0.06   # recency: P(success) rises after observing success
+    anchor_penalty:   0.04   # recency: P(failure) rises after observing failure
+
+  random_baseline:
+    p: 0.50            # ignores agent completely — pure noise baseline
+
+  ensemble_3:
+    members:
+      - {sensitivity: 0.95, specificity: 0.90}  # high
+      - {sensitivity: 0.85, specificity: 0.80}  # medium
+      - {sensitivity: 0.75, specificity: 0.65}  # low
+
+thresholds:
+  collapse_threshold: 0.40
+  changepoint_delta:  0.30
+  changepoint_window: 3
+  cvc_high:  0.75   # CVC above this → structure is real
+  vsi_low:   0.25   # VSI below this → verifier-insensitive (good)
+  bias_negligible: 0.05

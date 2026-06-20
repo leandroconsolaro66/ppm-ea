@@ -1,0 +1,25 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 40px;
+  color: #000;
+}
+h1 { font-size: 16pt; font-weight: bold; margin-top: 0; }
+h2 { font-size: 13pt; font-weight: bold; margin-top: 24pt; }
+h3 { font-size: 11pt; font-weight: bold; margin-top: 18pt; }
+p  { margin: 6pt 0; text-align: justify; }
+table { border-collapse: collapse; width: 100%; margin: 12pt 0; font-size: 10pt; }
+th, td { border: 1px solid #888; padding: 4pt 8pt; }
+th { background: #f0f0f0; }
+code, pre { font-family: "Courier New", Courier, monospace; font-size: 9.5pt; background: #f8f8f8; }
+pre { padding: 8pt; border: 1px solid #ddd; overflow-x: auto; }
+blockquote { margin: 8pt 20pt; padding-left: 10pt; border-left: 3px solid #ccc; color: #444; }
+img { max-width: 100%; height: auto; display: block; margin: 10pt auto; }
+ol, ul { padding-left: 24pt; }
+li { margin: 3pt 0; }
+hr { border: none; border-top: 1px solid #ccc; margin: 16pt 0; }
+strong { font-weight: bold; }
+em { font-style: italic; }

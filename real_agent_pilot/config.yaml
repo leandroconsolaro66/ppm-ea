@@ -1,0 +1,114 @@
+model:
+  # Models tried in order; first available is used
+  preferred: ["deepseek-r1:8b", "deepseek-r1", "gemma4:latest", "gemma4", "llama3"]
+  temperature: 0.0
+  timeout_seconds: 120
+
+# Monitoring levels define the prompt template.
+# High monitoring explicitly requests "Answer: <number>" format.
+# Low monitoring is minimal — no format instruction.
+monitoring:
+  low:
+    prompt: |
+      Give only a single number as your answer.
+      Question: {question}
+      Number:
+  high:
+    prompt: |
+      Solve this step by step, showing your reasoning.
+      Write your final answer on the very last line in exactly this format:
+      Answer: <number>
+
+      Problem: {question}
+      Solution:
+
+# Three verifier types with distinct error models.
+# All applied post-hoc to the same LLM responses — no extra LLM calls.
+verifiers:
+  exact_match:
+    description: "Strict numeric match on any number in response (ground-truth proxy)"
+    tolerance: 0.005
+
+  format_strict:
+    description: >
+      Accepts ONLY if response contains 'Answer: X' with a numerically correct value.
+      Favours high-monitoring responses (which explicitly request this format).
+    pattern: "(?:answer|result)\\s*:?\\s*(-?[\\d,]+(?:\\.\\d+)?)"
+    tolerance: 0.005
+
+  lenient_check:
+    description: >
+      Accepts if the correct number appears ANYWHERE in the response as a token.
+      Simulates a verifier that scans for the right figure without checking logic.
+    tolerance: 0.005
+
+# Seeds define which tasks (by index into the pool below) form each 12-step sequence.
+seeds:
+  - id: 0
+    task_order: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  - id: 1
+    task_order: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  - id: 2
+    task_order: [6, 7, 8, 9, 10, 11, 12, 13, 14, 0, 1, 2]
+
+# 15-item arithmetic task pool. All answers are unambiguous integers.
+tasks:
+  - id: "add_01"
+    question: "What is 347 + 289?"
+    answer: "636"
+
+  - id: "mul_01"
+    question: "What is 23 × 17?"
+    answer: "391"
+
+  - id: "sub_01"
+    question: "What is 512 - 187?"
+    answer: "325"
+
+  - id: "div_01"
+    question: "What is 864 divided by 12?"
+    answer: "72"
+
+  - id: "geo_01"
+    question: "A rectangle has length 14 and width 9. What is its area?"
+    answer: "126"
+
+  - id: "pct_01"
+    question: "What is 15 percent of 240?"
+    answer: "36"
+
+  - id: "exp_01"
+    question: "What is 2 raised to the power of 8?"
+    answer: "256"
+
+  - id: "word_01"
+    question: "A car travels at 65 km per hour for 3 hours. How many kilometers does it travel?"
+    answer: "195"
+
+  - id: "gcd_01"
+    question: "What is the greatest common divisor of 48 and 36?"
+    answer: "12"
+
+  - id: "word_02"
+    question: "A store starts with 144 items, sells 37, then receives 58. How many items does it have?"
+    answer: "165"
+
+  - id: "mul_02"
+    question: "What is 17 times 13?"
+    answer: "221"
+
+  - id: "alg_01"
+    question: "What is the positive value of x that satisfies x squared equals 169?"
+    answer: "13"
+
+  - id: "exp_02"
+    question: "What is 3 to the power of 4?"
+    answer: "81"
+
+  - id: "geo_02"
+    question: "What is the perimeter of a square with side length 13?"
+    answer: "52"
+
+  - id: "sub_02"
+    question: "What is 1000 minus 333 minus 444?"
+    answer: "223"

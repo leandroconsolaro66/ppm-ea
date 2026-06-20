@@ -1,0 +1,27 @@
+factors:
+  monitoring: [low, high]
+  verifier: [high, low]
+  entropy: [low, high]
+
+seeds: [42, 43, 44, 45, 46]
+
+tasks_per_regime: 4
+
+steps_per_task: 12
+
+simulation:
+  base_performance: 0.70
+  monitoring_boost: 0.12
+  verifier_boost: 0.15
+  verifier_penalty: 0.10
+  entropy_noise_high: 0.12
+  entropy_noise_low: 0.03
+  ablation_prob: 0.30
+  ablation_noise: 0.20
+
+thresholds:
+  collapse_threshold: 0.40
+  drift_threshold: 0.50
+  changepoint_delta: 0.30
+  changepoint_window: 3
+  rdis_dominant: 0.30

@@ -1,0 +1,25 @@
+﻿cff-version: 1.2.0
+title: >-
+  PPM-EA: Persistent Performance Models for Failure Regime
+  Analysis in Simulated LLM Agents
+message: >-
+  If you use this software or build on its methodology,
+  please cite it using the metadata below.
+type: software
+license: MIT
+repository-code: 'https://github.com/leandroconsolaro66/ppm-ea'  # ← fill in before publishing
+abstract: >-
+  A controlled simulation framework for studying evaluation-induced
+  structure in LLM agent performance. PPM-EA operationalizes three
+  experimental factors (monitoring intensity, verifier reliability,
+  prompt entropy) and measures collapse score, invariant drift, and
+  cross-seed regime stability to distinguish genuine agent failure
+  modes from verifier observation artifacts.
+keywords:
+  - LLM agents
+  - evaluation bias
+  - agent evaluation
+  - failure regimes
+  - closed-loop feedback
+  - simulation
+date-released: '2026-06-20'
